@@ -4,3 +4,4 @@ python-dotenv
 openai
 pypdf
 google-genai
+gunicorn
