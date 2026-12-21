@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Registration | Brainora AI</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="auth-wrap"><form class="panel" id="signupForm">
+<a class="brand" href="/">🧠 Brainora AI</a><h1>Create Student Account</h1><p class="muted">Register to start learning.</p>
+<label>Full name<input id="name" required></label>
+<label>Register number<input id="regno" required></label>
+<label>Email address<input id="email" type="email" required></label>
+<label>Password (minimum 8 characters)<input id="password" type="password" minlength="8" required></label>
+<label>Department<input id="department" placeholder="Information Technology"></label>
+<label>Year<select id="year"><option value="">Select year</option><option value="1">1st Year</option><option value="2">2nd Year</option><option value="3">3rd Year</option><option value="4">4th Year</option></select></label>
+<button class="btn full" type="submit">Register</button><p id="message" class="message"></p>
+<p>Already registered? <a href="/login.html">Login</a></p>
+</form></main><script src="/app.js"></script></body></html>

@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Quiz</title><link rel="stylesheet" href="/style.css"></head>
+<body><header class="topbar"><a class="brand" href="/">🧠 Brainora AI</a><a href="/dashboard.html">Dashboard</a></header>
+<main class="section narrow"><section class="panel"><h1>AI Quiz Generator</h1><p class="muted">Generate multiple-choice practice questions.</p>
+<form id="featureForm" data-feature="quiz">
+<label>Topic<input id="topic" required placeholder="e.g. Python functions"></label>
+<label>Number of questions<select id="count"><option>5</option><option>10</option></select></label>
+<button class="btn" type="submit">Generate Quiz</button></form>
+<p id="message" class="message"></p><pre id="result" class="result"></pre></section></main>
+<script src="/app.js"></script></body></html>
